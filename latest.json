@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channel": "development",
   "published": true,
-  "versionCode": 222477,
-  "versionName": "0.1.0-alpha22.home.2477",
-  "sourceRevision": "7b0dbcc809e35c3bae53fb71a9bf137db3b58841",
+  "versionCode": 222484,
+  "versionName": "0.1.0-alpha22.home.2484",
+  "sourceRevision": "47d84f8cd1f161655d7e070cf05864c744969ce4",
   "packageName": "dev.pocketpc.core",
   "minApi": 26,
-  "apkUrl": "https://github.com/Rogeriomatador/PocketPC-Updates/releases/download/home-alpha22-2477-7b0dbcc809e3/PocketPC-0.1.0-alpha22.home.2477.apk",
-  "apkSha256": "e216518fa66cbe09849aa597cea9148e04c6de6d0dea8c7f1440462a8518b013",
+  "apkUrl": "https://github.com/Rogeriomatador/PocketPC-Updates/releases/download/home-alpha22-2484-47d84f8cd1f1/PocketPC-0.1.0-alpha22.home.2484.apk",
+  "apkSha256": "eec94028d059d1604b2a7ed016be1a87d80b766dc5a4ced18bb7d0ac60bd00ee",
   "notes": "Novidades desta versão (desenvolvimento, Home Test):\n\n- Pocket Mines incluído: um Campo Minado para Windows 64 bits vem dentro do app. Em Runtimes, toque em \"Instalar em P:\\Games\" e depois em \"Abrir\".\n- Roblox: o PocketPC agora explica que a Roblox bloqueia a versão de PC no Wine e em emuladores, e abre o Roblox para Android com um toque.\n- Notas da versão aparecem aqui na Central de Atualizações.\n- Runtime Windows mais estável: mouse e teclado enviados fora da tela principal, limite de memória para quadros e ritmo de quadros ajustado ao tamanho da janela.\n\nAinda experimental: programas Windows dependem dos pacotes PRoot, Box64 e Wine e não têm validação física completa neste celular."
 }
