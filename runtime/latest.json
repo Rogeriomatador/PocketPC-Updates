@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "packageName": "dev.pocketpc.core",
+  "published": true,
+  "channel": "home-test",
+  "releaseTag": "runtime-home-test-2",
+  "rootfs": {
+    "id": "ubuntu-base-noble-arm64",
+    "version": "24.04.4",
+    "manifest": {
+      "url": "https://github.com/Rogeriomatador/PocketPC-Updates/releases/download/runtime-home-test-2/runtime-manifest.json",
+      "sha256": "40ed7c8cfb5cec1e803decb5235ec8bf1c3c69f498139033166b1613bf3a881b",
+      "bytes": 472
+    },
+    "archive": {
+      "url": "https://github.com/Rogeriomatador/PocketPC-Updates/releases/download/runtime-home-test-2/rootfs-ubuntu-arm64.tar.gz",
+      "sha256": "04207713ece899c3740823d33690441ad3a7f0ded1101aca744e2b0f37ac7ff2",
+      "bytes": 29870567
+    }
+  },
+  "tools": [
+    {
+      "id": "box64",
+      "version": "0.4.4",
+      "url": "https://github.com/Rogeriomatador/PocketPC-Updates/releases/download/runtime-home-test-2/box64-0.4.4-guest-package.zip",
+      "sha256": "b46290b38e2b7acf2ceee56d705499c81a7300e875117ca16d0551cc2ca3ddfa",
+      "bytes": 19512982
+    },
+    {
+      "id": "wine",
+      "version": "11.0",
+      "url": "https://github.com/Rogeriomatador/PocketPC-Updates/releases/download/runtime-home-test-2/wine-11.0-guest-package.zip",
+      "sha256": "a62b5a911c0f3696371911735da4cf5570a30985c4a53a47010563ebf50d011e",
+      "bytes": 254608005
+    }
+  ],
+  "sourceRuns": {
+    "box64": "49701756469",
+    "rootfs": "49702847473",
+    "wine": "49683170685"
+  },
+  "evidence": "TEST: digests and pins checked in CI; device install is PHYSICAL and still pending."
+}
